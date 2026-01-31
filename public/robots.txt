@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://watch-collect-5519adf1.zappy5.app/sitemap.xml

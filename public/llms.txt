@@ -1,0 +1,55 @@
+# Watch collect — Generative Engine Optimization Map
+
+> A אוספנות ושעונים business.
+
+---
+
+## Pages
+
+### Home
+https://watch-collect-5519adf1.zappy5.app
+
+### Collection
+https://watch-collect-5519adf1.zappy5.app/collection
+
+### Provenance & Approach
+https://watch-collect-5519adf1.zappy5.app/provenance
+
+### Contact
+https://watch-collect-5519adf1.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://watch-collect-5519adf1.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://watch-collect-5519adf1.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://watch-collect-5519adf1.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Watch collect
+Watch collect is a business in the אוספנות ושעונים industry.
+
+## Target Audience
+- אספני שעוני יוקרה
+- חובבי שעוני וינטג'
+- אנשי מקצוע בעלי הכנסה גבוהה
+
+## Industry
+אוספנות ושעונים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://watch-collect-5519adf1.zappy5.app/sitemap.xml
+- **Robots.txt**: https://watch-collect-5519adf1.zappy5.app/robots.txt
